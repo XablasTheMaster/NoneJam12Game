@@ -1,0 +1,11 @@
+tema: entre dois mundos
+
+mundo real - tecnologico
+
+mundo real tem um problema que só o mundo tecnologico consegue resolver
+
+//
+mundo real = chato
+mundo false = legal
+
+passa muito tempo no mundo legal e se esquece do mundo real
